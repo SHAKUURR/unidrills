@@ -138,7 +138,8 @@ export function ThreePartReviewForm() {
 									</Title>
 								</Group>
 								<Text size="sm" c="dimmed" mt="xs">
-									Rate and comment on the instructor's teaching effectiveness
+									Rate and comment on the instructor&apos;s teaching
+									effectiveness
 								</Text>
 							</Card.Section>
 
